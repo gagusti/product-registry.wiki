@@ -1,4 +1,4 @@
-Welcome to the product-registry wiki!
+## Welcome to the product-registry wiki!
 
 **US01:** Create Product Registry Project
 ***
